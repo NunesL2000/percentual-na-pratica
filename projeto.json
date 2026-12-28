@@ -1,0 +1,10 @@
+{
+  "nome": "Percentual na Prática",
+  "linguagem": "Python",
+  "descricao": "Calcula percentual, aumento, desconto e variação percentual.",
+  "execucao": "python app.py desconto 200 15",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
